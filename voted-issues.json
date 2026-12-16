@@ -241,12 +241,6 @@
       "Need a test/routine for hash alignment between test data images and `imagerepo.json`"
     ],
     [
-      1,
-      "<a href='https://github.com/SciTools/iris/issues/5499'>#5499</a>",
-      "<a href='https://github.com/trexfeathers'>@trexfeathers</a>",
-      "Experiment with community workarounds to duplicated warnings"
-    ],
-    [
       2,
       "<a href='https://github.com/SciTools/iris/issues/5485'>#5485</a>",
       "<a href='https://github.com/stephenworsley'>@stephenworsley</a>",
